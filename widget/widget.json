@@ -1,7 +1,7 @@
 {
  "_comment": "REAL data exported by /workspace/widget/scripts/export_widget.py; null = not available in the source files.",
  "schema": 3,
- "generatedAt": "2026-11-28T07:31:55-06:00",
+ "generatedAt": "2026-11-28T23:29:53-06:00",
  "dataDate": "2026-11-28",
  "links": {
   "site": "https://scythe89.github.io/scythe-vault/",
@@ -259,7 +259,7 @@
  },
  "rl": {
   "account": "Scythe",
-  "snapshotDate": "2026-11-27",
+  "snapshotDate": "2026-11-28",
   "prevSessionDate": "2026-11-26",
   "main": {
    "key": "2s",
@@ -355,13 +355,13 @@
  ],
  "siteCheck": {
   "csCombined": {
-   "site": 12919,
+   "site": 12937,
    "widget": 12937,
-   "match": false
+   "match": true
   },
   "csAccounts": {
-   "LuxScythe": false,
-   "Scythe_2": false
+   "LuxScythe": true,
+   "Scythe_2": true
   },
   "rlMain": {
    "match": false
