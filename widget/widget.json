@@ -1,8 +1,8 @@
 {
  "_comment": "REAL data exported by /workspace/widget/scripts/export_widget.py; null = not available in the source files.",
  "schema": 3,
- "generatedAt": "2026-11-28T23:29:53-06:00",
- "dataDate": "2026-11-28",
+ "generatedAt": "2026-11-29T07:28:11-06:00",
+ "dataDate": "2026-11-29",
  "links": {
   "site": "https://scythe89.github.io/scythe-vault/",
   "csPage": "https://scythe89.github.io/scythe-vault/#daily",
@@ -12,26 +12,26 @@
   "rlPage": "https://scythe89.github.io/scythe-vault/rl.html"
  },
  "cs": {
-  "combinedPrevious": 12919.26,
+  "combinedPrevious": 12936.92,
   "accounts": [
    {
     "account": "LuxScythe",
     "rows": [
+     {
+      "date": "2026-11-29",
+      "totalItems": 1597,
+      "uniqueItems": 711,
+      "marketableItems": 1569,
+      "value": 12066.1,
+      "topItem": "★ Butterfly Knife | Slaughter (Factory New)",
+      "topItemValue": 1723.01
+     },
      {
       "date": "2026-11-28",
       "totalItems": 1597,
       "uniqueItems": 711,
       "marketableItems": 1569,
       "value": 12099.61,
-      "topItem": "★ Butterfly Knife | Slaughter (Factory New)",
-      "topItemValue": 1723.0
-     },
-     {
-      "date": "2026-11-27",
-      "totalItems": 1597,
-      "uniqueItems": 711,
-      "marketableItems": 1569,
-      "value": 12084.3,
       "topItem": "★ Butterfly Knife | Slaughter (Factory New)",
       "topItemValue": 1723.0
      }
@@ -41,6 +41,15 @@
     "account": "Scythe_2",
     "rows": [
      {
+      "date": "2026-11-29",
+      "totalItems": 264,
+      "uniqueItems": 106,
+      "marketableItems": 256,
+      "value": 838.41,
+      "topItem": "★ Flip Knife | Urban Masked (Field-Tested)",
+      "topItemValue": 119.84
+     },
+     {
       "date": "2026-11-28",
       "totalItems": 264,
       "uniqueItems": 106,
@@ -48,23 +57,14 @@
       "value": 837.31,
       "topItem": "★ Flip Knife | Urban Masked (Field-Tested)",
       "topItemValue": 119.84
-     },
-     {
-      "date": "2026-11-27",
-      "totalItems": 264,
-      "uniqueItems": 106,
-      "marketableItems": 256,
-      "value": 834.96,
-      "topItem": "★ Flip Knife | Urban Masked (Field-Tested)",
-      "topItemValue": 119.84
      }
     ]
    }
   ],
   "signals": {
-   "date": "2026-11-28",
-   "sell": 44,
-   "hold": 8,
+   "date": "2026-11-29",
+   "sell": 41,
+   "hold": 10,
    "items": [
     {
      "name": "ESL One Katowice 2015 Challengers (Holo-Foil)",
@@ -91,14 +91,6 @@
      "signal": "list_now"
     },
     {
-     "name": "MLG Columbus 2016 Legends (Holo-Foil)",
-     "account": "LuxScythe",
-     "price": 36.3144,
-     "avg30": 41.0688,
-     "pct": -11.58,
-     "signal": "hold"
-    },
-    {
      "name": "Cologne 2016 Legends (Holo-Foil)",
      "account": "LuxScythe",
      "price": 34.769,
@@ -115,6 +107,14 @@
      "signal": "list_now"
     },
     {
+     "name": "Krakow 2017 Challengers (Holo-Foil)",
+     "account": "LuxScythe",
+     "price": 24.9815,
+     "avg30": 24.8898,
+     "pct": 0.37,
+     "signal": "list_now"
+    },
+    {
      "name": "ESL One Cologne 2015 Challengers (Foil)",
      "account": "LuxScythe",
      "price": 41.4271,
@@ -125,9 +125,9 @@
     {
      "name": "Krakow 2017 Challengers Autograph Capsule",
      "account": "LuxScythe",
-     "price": 21.9074,
-     "avg30": 26.2613,
-     "pct": -16.58,
+     "price": 21.5873,
+     "avg30": 26.0916,
+     "pct": -17.26,
      "signal": "hold"
     },
     {
@@ -141,9 +141,9 @@
     {
      "name": "Boston 2018 Minor Challengers with Flash Gaming Autograph Capsule",
      "account": "LuxScythe",
-     "price": 17.45,
-     "avg30": 17.1135,
-     "pct": 1.97,
+     "price": 16.9986,
+     "avg30": 16.93,
+     "pct": 0.4,
      "signal": "list_now"
     },
     {
@@ -171,6 +171,30 @@
      "signal": "hold"
     },
     {
+     "name": "Rio 2022 Challengers Sticker Capsule",
+     "account": "LuxScythe",
+     "price": 0.1841,
+     "avg30": 0.2152,
+     "pct": -14.45,
+     "signal": "hold"
+    },
+    {
+     "name": "Budapest 2025 Challengers Autograph Capsule",
+     "account": "LuxScythe",
+     "price": 0.2167,
+     "avg30": 0.2424,
+     "pct": -10.61,
+     "signal": "hold"
+    },
+    {
+     "name": "Rio 2022 Contenders Sticker Capsule",
+     "account": "LuxScythe",
+     "price": 0.2307,
+     "avg30": 0.2661,
+     "pct": -13.31,
+     "signal": "hold"
+    },
+    {
      "name": "Budapest 2025 Challengers Sticker Capsule",
      "account": "LuxScythe",
      "price": 0.1515,
@@ -181,9 +205,9 @@
     {
      "name": "Paris 2023 Contenders Sticker Capsule",
      "account": "LuxScythe",
-     "price": 0.077,
-     "avg30": 0.0902,
-     "pct": -14.63,
+     "price": 0.0757,
+     "avg30": 0.0892,
+     "pct": -15.09,
      "signal": "hold"
     },
     {
@@ -195,7 +219,7 @@
      "signal": "hold"
     }
    ],
-   "needYou": 44
+   "needYou": 41
   },
   "movers": [
    {
@@ -247,7 +271,7 @@
     "diff": 24.05
    }
   ],
-  "moversSource": "sell_check_detail_2026-11-28.csv",
+  "moversSource": "sell_check_detail_2026-11-29.csv",
   "frameFund": {
    "wallet": 185.53,
    "goal": 1328.0,
@@ -356,12 +380,12 @@
  "siteCheck": {
   "csCombined": {
    "site": 12937,
-   "widget": 12937,
-   "match": true
+   "widget": 12905,
+   "match": false
   },
   "csAccounts": {
-   "LuxScythe": true,
-   "Scythe_2": true
+   "LuxScythe": false,
+   "Scythe_2": false
   },
   "rlMain": {
    "match": false
