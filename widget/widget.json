@@ -1,7 +1,7 @@
 {
  "_comment": "REAL data exported by /workspace/widget/scripts/export_widget.py; null = not available in the source files.",
  "schema": 3,
- "generatedAt": "2026-11-29T07:28:11-06:00",
+ "generatedAt": "2026-11-29T23:30:54-06:00",
  "dataDate": "2026-11-29",
  "links": {
   "site": "https://scythe89.github.io/scythe-vault/",
@@ -283,16 +283,16 @@
  },
  "rl": {
   "account": "Scythe",
-  "snapshotDate": "2026-11-28",
-  "prevSessionDate": "2026-11-26",
+  "snapshotDate": "2026-11-29",
+  "prevSessionDate": "2026-11-28",
   "main": {
    "key": "2s",
    "playlist": "Ranked Doubles 2v2",
    "rank": "Champion III",
    "division": "Division I",
-   "mmr": 1328,
-   "matches": 69,
-   "prevMmr": 1318,
+   "mmr": 1308,
+   "matches": 75,
+   "prevMmr": 1328,
    "prevRank": "Champion III",
    "prevDivision": "Division I"
   },
@@ -302,8 +302,8 @@
     "playlist": "Ranked Standard 3v3",
     "rank": "Champion I",
     "division": "Division II",
-    "mmr": 1117,
-    "matches": 55,
+    "mmr": 1126,
+    "matches": 56,
     "prevMmr": 1117,
     "prevRank": "Champion I",
     "prevDivision": "Division II"
@@ -321,7 +321,7 @@
    }
   ],
   "hours": {
-   "main": 7257.0,
+   "main": 7258.0,
    "alt": 1245.9,
    "prevMain": 7257.0,
    "prevAlt": 1245.9,
@@ -329,8 +329,8 @@
    "altName": "Scythe 2"
   },
   "lastSession": {
-   "date": "Nov 26",
-   "matches": 1
+   "date": "Nov 29",
+   "matches": 6
   }
  },
  "targets": [
@@ -379,13 +379,13 @@
  ],
  "siteCheck": {
   "csCombined": {
-   "site": 12937,
+   "site": 12905,
    "widget": 12905,
-   "match": false
+   "match": true
   },
   "csAccounts": {
-   "LuxScythe": false,
-   "Scythe_2": false
+   "LuxScythe": true,
+   "Scythe_2": true
   },
   "rlMain": {
    "match": false
