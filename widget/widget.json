@@ -1,7 +1,7 @@
 {
  "_comment": "REAL data exported by /workspace/widget/scripts/export_widget.py; null = not available in the source files.",
  "schema": 3,
- "generatedAt": "2026-11-30T07:25:25-06:00",
+ "generatedAt": "2026-11-30T23:25:19-06:00",
  "dataDate": "2026-11-30",
  "links": {
   "site": "https://scythe89.github.io/scythe-vault/",
@@ -22,7 +22,7 @@
       "totalItems": 1597,
       "uniqueItems": 711,
       "marketableItems": 1569,
-      "value": 12098.92,
+      "value": 12099.08,
       "topItem": "★ Butterfly Knife | Slaughter (Factory New)",
       "topItemValue": 1723.01
      },
@@ -307,7 +307,7 @@
  },
  "rl": {
   "account": "Scythe",
-  "snapshotDate": "2026-11-29",
+  "snapshotDate": "2026-11-30",
   "prevSessionDate": "2026-11-28",
   "main": {
    "key": "2s",
@@ -403,13 +403,13 @@
  ],
  "siteCheck": {
   "csCombined": {
-   "site": 12905,
-   "widget": 12935,
-   "match": false
+   "site": 12936,
+   "widget": 12936,
+   "match": true
   },
   "csAccounts": {
-   "LuxScythe": false,
-   "Scythe_2": false
+   "LuxScythe": true,
+   "Scythe_2": true
   },
   "rlMain": {
    "match": false
