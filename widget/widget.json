@@ -1,7 +1,7 @@
 {
  "_comment": "REAL data exported by /workspace/widget/scripts/export_widget.py; null = not available in the source files.",
  "schema": 3,
- "generatedAt": "2026-12-05T07:23:21-06:00",
+ "generatedAt": "2026-12-05T23:26:48-06:00",
  "dataDate": "2026-12-05",
  "links": {
   "site": "https://scythe89.github.io/scythe-vault/",
@@ -22,9 +22,9 @@
       "totalItems": 1597,
       "uniqueItems": 711,
       "marketableItems": 1569,
-      "value": 10931.77,
-      "topItem": "ESL One Katowice 2015 Challengers (Holo-Foil)",
-      "topItemValue": 954.78
+      "value": 11536.74,
+      "topItem": "★ Butterfly Knife | Slaughter (Factory New)",
+      "topItemValue": 1131.75
      },
      {
       "date": "2026-12-04",
@@ -45,7 +45,7 @@
       "totalItems": 264,
       "uniqueItems": 106,
       "marketableItems": 256,
-      "value": 746.29,
+      "value": 782.87,
       "topItem": "★ Flip Knife | Urban Masked (Field-Tested)",
       "topItemValue": 117.06
      },
@@ -323,7 +323,7 @@
  },
  "rl": {
   "account": "Scythe",
-  "snapshotDate": "2026-12-04",
+  "snapshotDate": "2026-12-05",
   "prevSessionDate": "2026-12-03",
   "main": {
    "key": "2s",
@@ -419,8 +419,8 @@
  ],
  "siteCheck": {
   "csCombined": {
-   "site": 11678,
-   "widget": 11678,
+   "site": 12320,
+   "widget": 12320,
    "match": true
   },
   "csAccounts": {
