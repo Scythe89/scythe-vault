@@ -1,7 +1,7 @@
 {
  "_comment": "REAL data exported by /workspace/widget/scripts/export_widget.py; null = not available in the source files.",
  "schema": 3,
- "generatedAt": "2026-12-08T07:31:48-06:00",
+ "generatedAt": "2026-12-08T23:24:20-06:00",
  "dataDate": "2026-12-08",
  "links": {
   "site": "https://scythe89.github.io/scythe-vault/",
@@ -22,9 +22,9 @@
       "totalItems": 1598,
       "uniqueItems": 711,
       "marketableItems": 1570,
-      "value": 11153.16,
-      "topItem": "★ Butterfly Knife | Slaughter (Factory New)",
-      "topItemValue": 1324.93
+      "value": 10935.76,
+      "topItem": "ESL One Katowice 2015 Challengers (Holo-Foil)",
+      "topItemValue": 954.78
      },
      {
       "date": "2026-12-07",
@@ -307,15 +307,15 @@
  },
  "rl": {
   "account": "Scythe",
-  "snapshotDate": "2026-12-07",
-  "prevSessionDate": "2026-12-05",
+  "snapshotDate": "2026-12-08",
+  "prevSessionDate": "2026-12-07",
   "main": {
    "key": "2s",
    "playlist": "Ranked Doubles 2v2",
    "rank": "Champion II",
    "division": "Division IV",
-   "mmr": 1289,
-   "matches": 83,
+   "mmr": 1300,
+   "matches": 90,
    "prevMmr": 1289,
    "prevRank": "Champion II",
    "prevDivision": "Division IV"
@@ -325,9 +325,9 @@
     "key": "3s",
     "playlist": "Ranked Standard 3v3",
     "rank": "Champion I",
-    "division": "Division II",
-    "mmr": 1126,
-    "matches": 56,
+    "division": "Division III",
+    "mmr": 1130,
+    "matches": 69,
     "prevMmr": 1126,
     "prevRank": "Champion I",
     "prevDivision": "Division II"
@@ -345,7 +345,7 @@
    }
   ],
   "hours": {
-   "main": 7259.0,
+   "main": 7262.0,
    "alt": 1245.9,
    "prevMain": 7259.0,
    "prevAlt": 1245.9,
@@ -354,7 +354,7 @@
   },
   "lastSession": {
    "date": null,
-   "matches": 2
+   "matches": 7
   }
  },
  "targets": [
@@ -404,11 +404,11 @@
  "siteCheck": {
   "csCombined": {
    "site": 11682,
-   "widget": 11900,
-   "match": false
+   "widget": 11682,
+   "match": true
   },
   "csAccounts": {
-   "LuxScythe": false,
+   "LuxScythe": true,
    "Scythe_2": true
   },
   "rlMain": {
