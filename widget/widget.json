@@ -1,7 +1,7 @@
 {
  "_comment": "REAL data exported by /workspace/widget/scripts/export_widget.py; null = not available in the source files.",
  "schema": 3,
- "generatedAt": "2026-12-10T07:29:25-06:00",
+ "generatedAt": "2026-12-10T23:26:07-06:00",
  "dataDate": "2026-12-10",
  "links": {
   "site": "https://scythe89.github.io/scythe-vault/",
@@ -22,9 +22,9 @@
       "totalItems": 1598,
       "uniqueItems": 711,
       "marketableItems": 1570,
-      "value": 11403.05,
-      "topItem": "★ Butterfly Knife | Slaughter (Factory New)",
-      "topItemValue": 1407.47
+      "value": 10957.42,
+      "topItem": "ESL One Katowice 2015 Challengers (Holo-Foil)",
+      "topItemValue": 954.78
      },
      {
       "date": "2026-12-09",
@@ -291,16 +291,16 @@
  },
  "rl": {
   "account": "Scythe",
-  "snapshotDate": "2026-12-09",
-  "prevSessionDate": "2026-12-07",
+  "snapshotDate": "2026-12-10",
+  "prevSessionDate": "2026-12-09",
   "main": {
    "key": "2s",
    "playlist": "Ranked Doubles 2v2",
    "rank": "Champion II",
    "division": "Division IV",
-   "mmr": 1300,
-   "matches": 90,
-   "prevMmr": 1289,
+   "mmr": 1308,
+   "matches": 91,
+   "prevMmr": 1300,
    "prevRank": "Champion II",
    "prevDivision": "Division IV"
   },
@@ -312,9 +312,9 @@
     "division": "Division III",
     "mmr": 1130,
     "matches": 69,
-    "prevMmr": 1126,
+    "prevMmr": 1130,
     "prevRank": "Champion I",
-    "prevDivision": "Division II"
+    "prevDivision": "Division III"
    },
    {
     "key": "1s",
@@ -331,14 +331,14 @@
   "hours": {
    "main": 7262.0,
    "alt": 1245.9,
-   "prevMain": 7259.0,
+   "prevMain": 7262.0,
    "prevAlt": 1245.9,
    "mainName": "Scythe",
    "altName": "Scythe 2"
   },
   "lastSession": {
    "date": null,
-   "matches": 7
+   "matches": 1
   }
  },
  "targets": [
@@ -387,13 +387,13 @@
  ],
  "siteCheck": {
   "csCombined": {
-   "site": 11685,
-   "widget": 12150,
-   "match": false
+   "site": 11704,
+   "widget": 11704,
+   "match": true
   },
   "csAccounts": {
-   "LuxScythe": false,
-   "Scythe_2": false
+   "LuxScythe": true,
+   "Scythe_2": true
   },
   "rlMain": {
    "match": false
