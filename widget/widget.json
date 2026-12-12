@@ -1,7 +1,7 @@
 {
  "_comment": "REAL data exported by /workspace/widget/scripts/export_widget.py; null = not available in the source files.",
  "schema": 3,
- "generatedAt": "2026-12-11T07:30:46-06:00",
+ "generatedAt": "2026-12-11T23:32:04-06:00",
  "dataDate": "2026-12-11",
  "links": {
   "site": "https://scythe89.github.io/scythe-vault/",
@@ -22,9 +22,9 @@
       "totalItems": 1598,
       "uniqueItems": 711,
       "marketableItems": 1570,
-      "value": 11436.96,
+      "value": 11529.96,
       "topItem": "★ Butterfly Knife | Slaughter (Factory New)",
-      "topItemValue": 1407.47
+      "topItemValue": 1131.75
      },
      {
       "date": "2026-12-10",
@@ -45,7 +45,7 @@
       "totalItems": 264,
       "uniqueItems": 106,
       "marketableItems": 256,
-      "value": 750.03,
+      "value": 781.3,
       "topItem": "★ Flip Knife | Urban Masked (Field-Tested)",
       "topItemValue": 117.06
      },
@@ -315,7 +315,7 @@
  },
  "rl": {
   "account": "Scythe",
-  "snapshotDate": "2026-12-10",
+  "snapshotDate": "2026-12-11",
   "prevSessionDate": "2026-12-09",
   "main": {
    "key": "2s",
@@ -411,13 +411,13 @@
  ],
  "siteCheck": {
   "csCombined": {
-   "site": 11704,
-   "widget": 12187,
-   "match": false
+   "site": 12311,
+   "widget": 12311,
+   "match": true
   },
   "csAccounts": {
-   "LuxScythe": false,
-   "Scythe_2": false
+   "LuxScythe": true,
+   "Scythe_2": true
   },
   "rlMain": {
    "match": false
