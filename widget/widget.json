@@ -1,7 +1,7 @@
 {
  "_comment": "REAL data exported by /workspace/widget/scripts/export_widget.py; null = not available in the source files.",
  "schema": 3,
- "generatedAt": "2026-12-13T07:31:26-06:00",
+ "generatedAt": "2026-12-13T23:32:52-06:00",
  "dataDate": "2026-12-13",
  "links": {
   "site": "https://scythe89.github.io/scythe-vault/",
@@ -22,9 +22,9 @@
       "totalItems": 1598,
       "uniqueItems": 711,
       "marketableItems": 1570,
-      "value": 11562.98,
-      "topItem": "★ Butterfly Knife | Slaughter (Factory New)",
-      "topItemValue": 1491.93
+      "value": 10989.54,
+      "topItem": "ESL One Katowice 2015 Challengers (Holo-Foil)",
+      "topItemValue": 954.78
      },
      {
       "date": "2026-12-12",
@@ -331,18 +331,18 @@
  },
  "rl": {
   "account": "Scythe",
-  "snapshotDate": "2026-12-12",
-  "prevSessionDate": "2026-12-11",
+  "snapshotDate": "2026-12-13",
+  "prevSessionDate": "2026-12-12",
   "main": {
    "key": "2s",
    "playlist": "Ranked Doubles 2v2",
    "rank": "Champion III",
    "division": "Division II",
-   "mmr": 1336,
-   "matches": 108,
-   "prevMmr": 1308,
-   "prevRank": "Champion II",
-   "prevDivision": "Division IV"
+   "mmr": 1357,
+   "matches": 128,
+   "prevMmr": 1336,
+   "prevRank": "Champion III",
+   "prevDivision": "Division II"
   },
   "others": [
    {
@@ -369,16 +369,16 @@
    }
   ],
   "hours": {
-   "main": 7265.0,
+   "main": 7267.0,
    "alt": 1245.9,
-   "prevMain": 7262.0,
+   "prevMain": 7265.0,
    "prevAlt": 1245.9,
    "mainName": "Scythe",
    "altName": "Scythe 2"
   },
   "lastSession": {
    "date": null,
-   "matches": 17
+   "matches": 20
   }
  },
  "targets": [
@@ -427,8 +427,8 @@
  ],
  "siteCheck": {
   "csCombined": {
-   "site": 11758,
-   "widget": 12313,
+   "site": 12313,
+   "widget": 11740,
    "match": false
   },
   "csAccounts": {
