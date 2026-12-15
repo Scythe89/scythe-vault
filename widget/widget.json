@@ -1,7 +1,7 @@
 {
  "_comment": "REAL data exported by /workspace/widget/scripts/export_widget.py; null = not available in the source files.",
  "schema": 3,
- "generatedAt": "2026-12-14T07:29:04-06:00",
+ "generatedAt": "2026-12-14T23:24:31-06:00",
  "dataDate": "2026-12-14",
  "links": {
   "site": "https://scythe89.github.io/scythe-vault/",
@@ -22,9 +22,9 @@
       "totalItems": 1598,
       "uniqueItems": 711,
       "marketableItems": 1570,
-      "value": 11458.51,
-      "topItem": "★ Butterfly Knife | Slaughter (Factory New)",
-      "topItemValue": 1490.0
+      "value": 10991.1,
+      "topItem": "ESL One Katowice 2015 Challengers (Holo-Foil)",
+      "topItemValue": 954.78
      },
      {
       "date": "2026-12-13",
@@ -347,16 +347,16 @@
  },
  "rl": {
   "account": "Scythe",
-  "snapshotDate": "2026-12-13",
-  "prevSessionDate": "2026-12-12",
+  "snapshotDate": "2026-12-14",
+  "prevSessionDate": "2026-12-13",
   "main": {
    "key": "2s",
    "playlist": "Ranked Doubles 2v2",
-   "rank": "Champion III",
-   "division": "Division II",
-   "mmr": 1357,
-   "matches": 128,
-   "prevMmr": 1336,
+   "rank": "Champion II",
+   "division": "Division IV",
+   "mmr": 1301,
+   "matches": 2,
+   "prevMmr": 1357,
    "prevRank": "Champion III",
    "prevDivision": "Division II"
   },
@@ -365,9 +365,9 @@
     "key": "3s",
     "playlist": "Ranked Standard 3v3",
     "rank": "Champion I",
-    "division": "Division III",
-    "mmr": 1130,
-    "matches": 69,
+    "division": "Division II",
+    "mmr": 1105,
+    "matches": 1,
     "prevMmr": 1130,
     "prevRank": "Champion I",
     "prevDivision": "Division III"
@@ -376,25 +376,25 @@
     "key": "1s",
     "playlist": "Ranked Duel 1v1",
     "rank": "Diamond II",
-    "division": "Division III",
-    "mmr": 913,
-    "matches": 2,
+    "division": "Division II",
+    "mmr": 889,
+    "matches": 0,
     "prevMmr": 913,
     "prevRank": "Diamond II",
     "prevDivision": "Division III"
    }
   ],
   "hours": {
-   "main": 7267.0,
+   "main": 7268.0,
    "alt": 1245.9,
-   "prevMain": 7265.0,
+   "prevMain": 7267.0,
    "prevAlt": 1245.9,
    "mainName": "Scythe",
    "altName": "Scythe 2"
   },
   "lastSession": {
    "date": null,
-   "matches": 20
+   "matches": -126
   }
  },
  "targets": [
@@ -443,12 +443,12 @@
  ],
  "siteCheck": {
   "csCombined": {
-   "site": 12313,
-   "widget": 12209,
-   "match": false
+   "site": 11741,
+   "widget": 11741,
+   "match": true
   },
   "csAccounts": {
-   "LuxScythe": false,
+   "LuxScythe": true,
    "Scythe_2": true
   },
   "rlMain": {
