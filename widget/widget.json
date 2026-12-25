@@ -1,7 +1,7 @@
 {
  "_comment": "REAL data exported by /workspace/widget/scripts/export_widget.py; null = not available in the source files.",
  "schema": 3,
- "generatedAt": "2026-12-24T07:24:12-06:00",
+ "generatedAt": "2026-12-24T23:28:54-06:00",
  "dataDate": "2026-12-24",
  "links": {
   "site": "https://scythe89.github.io/scythe-vault/",
@@ -22,9 +22,9 @@
       "totalItems": 1597,
       "uniqueItems": 710,
       "marketableItems": 1569,
-      "value": 9861.96,
+      "value": 10225.67,
       "topItem": "ESL One Katowice 2015 Challengers (Holo-Foil)",
-      "topItemValue": 920.68
+      "topItemValue": 954.78
      },
      {
       "date": "2026-12-23",
@@ -323,16 +323,16 @@
  },
  "rl": {
   "account": "Scythe",
-  "snapshotDate": "2026-12-23",
-  "prevSessionDate": "2026-12-21",
+  "snapshotDate": "2026-12-24",
+  "prevSessionDate": "2026-12-23",
   "main": {
    "key": "2s",
    "playlist": "Ranked Doubles 2v2",
    "rank": "Champion II",
    "division": "Division IV",
    "mmr": 1288,
-   "matches": 21,
-   "prevMmr": 1285,
+   "matches": 23,
+   "prevMmr": 1288,
    "prevRank": "Champion II",
    "prevDivision": "Division IV"
   },
@@ -344,7 +344,7 @@
     "division": "Division II",
     "mmr": 1122,
     "matches": 6,
-    "prevMmr": 1107,
+    "prevMmr": 1122,
     "prevRank": "Champion I",
     "prevDivision": "Division II"
    },
@@ -363,14 +363,14 @@
   "hours": {
    "main": 7271.0,
    "alt": 1245.9,
-   "prevMain": 7270.0,
+   "prevMain": 7271.0,
    "prevAlt": 1245.9,
    "mainName": "Scythe",
    "altName": "Scythe 2"
   },
   "lastSession": {
-   "date": "Dec 22",
-   "matches": 10
+   "date": "Dec 24",
+   "matches": 2
   }
  },
  "targets": [
@@ -419,13 +419,13 @@
  ],
  "siteCheck": {
   "csCombined": {
-   "site": 10969,
-   "widget": 10618,
-   "match": false
+   "site": 10982,
+   "widget": 10982,
+   "match": true
   },
   "csAccounts": {
-   "LuxScythe": false,
-   "Scythe_2": false
+   "LuxScythe": true,
+   "Scythe_2": true
   },
   "rlMain": {
    "match": false
