@@ -1,7 +1,7 @@
 {
  "_comment": "REAL data exported by /workspace/widget/scripts/export_widget.py; null = not available in the source files.",
  "schema": 3,
- "generatedAt": "2026-12-26T07:28:45-06:00",
+ "generatedAt": "2026-12-26T23:30:16-06:00",
  "dataDate": "2026-12-26",
  "links": {
   "site": "https://scythe89.github.io/scythe-vault/",
@@ -22,9 +22,9 @@
       "totalItems": 1597,
       "uniqueItems": 710,
       "marketableItems": 1569,
-      "value": 9904.86,
+      "value": 10227.82,
       "topItem": "ESL One Katowice 2015 Challengers (Holo-Foil)",
-      "topItemValue": 870.26
+      "topItemValue": 954.78
      },
      {
       "date": "2026-12-25",
@@ -371,7 +371,7 @@
  },
  "rl": {
   "account": "Scythe",
-  "snapshotDate": "2026-12-25",
+  "snapshotDate": "2026-12-26",
   "prevSessionDate": "2026-12-23",
   "main": {
    "key": "2s",
@@ -467,12 +467,12 @@
  ],
  "siteCheck": {
   "csCombined": {
-   "site": 10983,
-   "widget": 10662,
-   "match": false
+   "site": 10985,
+   "widget": 10985,
+   "match": true
   },
   "csAccounts": {
-   "LuxScythe": false,
+   "LuxScythe": true,
    "Scythe_2": true
   },
   "rlMain": {
