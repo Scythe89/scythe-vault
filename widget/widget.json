@@ -1,7 +1,7 @@
 {
  "_comment": "REAL data exported by /workspace/widget/scripts/export_widget.py; null = not available in the source files.",
  "schema": 3,
- "generatedAt": "2026-12-27T07:32:50-06:00",
+ "generatedAt": "2026-12-27T23:31:05-06:00",
  "dataDate": "2026-12-27",
  "links": {
   "site": "https://scythe89.github.io/scythe-vault/",
@@ -22,9 +22,9 @@
       "totalItems": 1597,
       "uniqueItems": 710,
       "marketableItems": 1569,
-      "value": 10025.03,
+      "value": 10227.99,
       "topItem": "ESL One Katowice 2015 Challengers (Holo-Foil)",
-      "topItemValue": 899.04
+      "topItemValue": 954.78
      },
      {
       "date": "2026-12-26",
@@ -45,7 +45,7 @@
       "totalItems": 264,
       "uniqueItems": 106,
       "marketableItems": 256,
-      "value": 756.96,
+      "value": 799.8,
       "topItem": "★ Flip Knife | Urban Masked (Field-Tested)",
       "topItemValue": 117.06
      },
@@ -379,15 +379,15 @@
  },
  "rl": {
   "account": "Scythe",
-  "snapshotDate": "2026-12-26",
-  "prevSessionDate": "2026-12-23",
+  "snapshotDate": "2026-12-27",
+  "prevSessionDate": "2026-12-26",
   "main": {
    "key": "2s",
    "playlist": "Ranked Doubles 2v2",
-   "rank": "Champion II",
-   "division": "Division IV",
-   "mmr": 1288,
-   "matches": 23,
+   "rank": "Champion III",
+   "division": "Division I",
+   "mmr": 1311,
+   "matches": 27,
    "prevMmr": 1288,
    "prevRank": "Champion II",
    "prevDivision": "Division IV"
@@ -397,9 +397,9 @@
     "key": "3s",
     "playlist": "Ranked Standard 3v3",
     "rank": "Champion I",
-    "division": "Division II",
-    "mmr": 1122,
-    "matches": 6,
+    "division": "Division I",
+    "mmr": 1091,
+    "matches": 17,
     "prevMmr": 1122,
     "prevRank": "Champion I",
     "prevDivision": "Division II"
@@ -417,7 +417,7 @@
    }
   ],
   "hours": {
-   "main": 7271.0,
+   "main": 7273.0,
    "alt": 1245.9,
    "prevMain": 7271.0,
    "prevAlt": 1245.9,
@@ -425,8 +425,8 @@
    "altName": "Scythe 2"
   },
   "lastSession": {
-   "date": "Dec 24",
-   "matches": 2
+   "date": null,
+   "matches": 4
   }
  },
  "targets": [
@@ -475,12 +475,12 @@
  ],
  "siteCheck": {
   "csCombined": {
-   "site": 10985,
-   "widget": 10782,
-   "match": false
+   "site": 11028,
+   "widget": 11028,
+   "match": true
   },
   "csAccounts": {
-   "LuxScythe": false,
+   "LuxScythe": true,
    "Scythe_2": true
   },
   "rlMain": {
