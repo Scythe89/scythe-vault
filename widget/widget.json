@@ -1,8 +1,8 @@
 {
  "_comment": "REAL data exported by /workspace/widget/scripts/export_widget.py; null = not available in the source files.",
  "schema": 3,
- "generatedAt": "2026-12-28T23:26:06-06:00",
- "dataDate": "2026-12-28",
+ "generatedAt": "2026-12-29T07:30:27-06:00",
+ "dataDate": "2026-12-29",
  "links": {
   "site": "https://scythe89.github.io/scythe-vault/",
   "csPage": "https://scythe89.github.io/scythe-vault/#daily",
@@ -12,26 +12,26 @@
   "rlPage": "https://scythe89.github.io/scythe-vault/rl.html"
  },
  "cs": {
-  "combinedPrevious": 11027.79,
+  "combinedPrevious": 11039.24,
   "accounts": [
    {
     "account": "LuxScythe",
     "rows": [
+     {
+      "date": "2026-12-29",
+      "totalItems": 1597,
+      "uniqueItems": 710,
+      "marketableItems": 1569,
+      "value": 10024.32,
+      "topItem": "ESL One Katowice 2015 Challengers (Holo-Foil)",
+      "topItemValue": 899.04
+     },
      {
       "date": "2026-12-28",
       "totalItems": 1597,
       "uniqueItems": 710,
       "marketableItems": 1569,
       "value": 10228.49,
-      "topItem": "ESL One Katowice 2015 Challengers (Holo-Foil)",
-      "topItemValue": 954.78
-     },
-     {
-      "date": "2026-12-27",
-      "totalItems": 1597,
-      "uniqueItems": 710,
-      "marketableItems": 1569,
-      "value": 10227.99,
       "topItem": "ESL One Katowice 2015 Challengers (Holo-Foil)",
       "topItemValue": 954.78
      }
@@ -41,6 +41,15 @@
     "account": "Scythe_2",
     "rows": [
      {
+      "date": "2026-12-29",
+      "totalItems": 264,
+      "uniqueItems": 106,
+      "marketableItems": 256,
+      "value": 832.6,
+      "topItem": "★ Flip Knife | Urban Masked (Field-Tested)",
+      "topItemValue": 117.06
+     },
+     {
       "date": "2026-12-28",
       "totalItems": 264,
       "uniqueItems": 106,
@@ -48,21 +57,12 @@
       "value": 810.75,
       "topItem": "★ Flip Knife | Urban Masked (Field-Tested)",
       "topItemValue": 117.06
-     },
-     {
-      "date": "2026-12-27",
-      "totalItems": 264,
-      "uniqueItems": 106,
-      "marketableItems": 256,
-      "value": 799.8,
-      "topItem": "★ Flip Knife | Urban Masked (Field-Tested)",
-      "topItemValue": 117.06
      }
     ]
    }
   ],
   "signals": {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "sell": 62,
    "hold": 2,
    "items": [
@@ -93,17 +93,9 @@
     {
      "name": "MLG Columbus 2016 Legends (Holo-Foil)",
      "account": "LuxScythe",
-     "price": 42.581,
-     "avg30": 39.5637,
-     "pct": 7.63,
-     "signal": "list_now"
-    },
-    {
-     "name": "ESL One Katowice 2015 Legends (Holo-Foil)",
-     "account": "LuxScythe",
-     "price": 155.227,
-     "avg30": 152.4283,
-     "pct": 1.84,
+     "price": 40.2822,
+     "avg30": 39.3092,
+     "pct": 2.47,
      "signal": "list_now"
     },
     {
@@ -133,25 +125,33 @@
     {
      "name": "Krakow 2017 Challengers (Holo-Foil)",
      "account": "LuxScythe",
-     "price": 26.7712,
-     "avg30": 21.7859,
-     "pct": 22.88,
-     "signal": "list_now"
-    },
-    {
-     "name": "ESL One Cologne 2015 Challengers (Foil)",
-     "account": "LuxScythe",
-     "price": 41.0089,
-     "avg30": 40.7776,
-     "pct": 0.57,
+     "price": 26.6592,
+     "avg30": 21.866,
+     "pct": 21.92,
      "signal": "list_now"
     },
     {
      "name": "Boston 2018 Minor Challengers with Flash Gaming (Holo-Foil)",
      "account": "LuxScythe",
-     "price": 33.1254,
-     "avg30": 32.8277,
-     "pct": 0.91,
+     "price": 34.5216,
+     "avg30": 32.9314,
+     "pct": 4.83,
+     "signal": "list_now"
+    },
+    {
+     "name": "Krakow 2017 Legends Autograph Capsule",
+     "account": "LuxScythe",
+     "price": 21.8454,
+     "avg30": 20.0894,
+     "pct": 8.74,
+     "signal": "list_now"
+    },
+    {
+     "name": "Krakow 2017 Challengers Autograph Capsule",
+     "account": "LuxScythe",
+     "price": 25.4882,
+     "avg30": 24.6459,
+     "pct": 3.42,
      "signal": "list_now"
     },
     {
@@ -181,9 +181,9 @@
     {
      "name": "Boston 2018 Minor Challengers with Flash Gaming Autograph Capsule",
      "account": "LuxScythe",
-     "price": 15.9987,
-     "avg30": 15.4367,
-     "pct": 3.64,
+     "price": 16.0294,
+     "avg30": 15.5483,
+     "pct": 3.09,
      "signal": "list_now"
     },
     {
@@ -197,9 +197,9 @@
     {
      "name": "Boston 2018 Returning Challengers Autograph Capsule",
      "account": "LuxScythe",
-     "price": 12.1224,
-     "avg30": 11.2995,
-     "pct": 7.28,
+     "price": 12.2192,
+     "avg30": 11.3277,
+     "pct": 7.87,
      "signal": "list_now"
     },
     {
@@ -213,137 +213,121 @@
     {
      "name": "Katowice 2019 Minor Challengers Autograph Capsule",
      "account": "LuxScythe",
-     "price": 4.9777,
-     "avg30": 5.6544,
-     "pct": -11.97,
+     "price": 4.9126,
+     "avg30": 5.6413,
+     "pct": -12.92,
      "signal": "hold"
     },
     {
      "name": "Katowice 2019 Returning Challengers Autograph Capsule",
      "account": "LuxScythe",
-     "price": 5.0971,
-     "avg30": 5.0176,
-     "pct": 1.58,
+     "price": 5.1009,
+     "avg30": 5.027,
+     "pct": 1.47,
      "signal": "list_now"
     },
     {
      "name": "Antwerp 2022 Legends Sticker Capsule",
      "account": "LuxScythe",
-     "price": 0.3813,
-     "avg30": 0.3742,
-     "pct": 1.89,
-     "signal": "list_now"
-    },
-    {
-     "name": "Antwerp 2022 Legends Autograph Capsule",
-     "account": "LuxScythe",
-     "price": 0.329,
-     "avg30": 0.3145,
-     "pct": 4.62,
-     "signal": "list_now"
-    },
-    {
-     "name": "Antwerp 2022 Champions Autograph Capsule",
-     "account": "LuxScythe",
-     "price": 0.3562,
-     "avg30": 0.351,
-     "pct": 1.48,
+     "price": 0.3822,
+     "avg30": 0.3736,
+     "pct": 2.29,
      "signal": "list_now"
     },
     {
      "name": "Rio 2022 Challengers Sticker Capsule",
      "account": "LuxScythe",
      "price": 0.18,
-     "avg30": 0.1675,
-     "pct": 7.48,
+     "avg30": 0.1669,
+     "pct": 7.86,
      "signal": "list_now"
     },
     {
      "name": "Budapest 2025 Champions Autograph Capsule",
      "account": "LuxScythe",
-     "price": 0.2587,
-     "avg30": 0.2526,
-     "pct": 2.4,
+     "price": 0.2548,
+     "avg30": 0.2525,
+     "pct": 0.9,
      "signal": "list_now"
     },
     {
      "name": "Budapest 2025 Challengers Autograph Capsule",
      "account": "LuxScythe",
-     "price": 0.2565,
-     "avg30": 0.2392,
-     "pct": 7.21,
+     "price": 0.2602,
+     "avg30": 0.2409,
+     "pct": 8.02,
      "signal": "list_now"
     },
     {
      "name": "CS20 Sticker Capsule",
      "account": "LuxScythe",
-     "price": 0.7801,
-     "avg30": 0.7722,
-     "pct": 1.02,
+     "price": 0.7994,
+     "avg30": 0.7762,
+     "pct": 2.99,
      "signal": "list_now"
     },
     {
      "name": "10 Year Birthday Sticker Capsule",
      "account": "LuxScythe",
      "price": 0.803,
-     "avg30": 0.7583,
-     "pct": 5.89,
+     "avg30": 0.759,
+     "pct": 5.8,
      "signal": "list_now"
     },
     {
      "name": "Paris 2023 Legends Sticker Capsule",
      "account": "LuxScythe",
-     "price": 0.0959,
+     "price": 0.096,
      "avg30": 0.0936,
-     "pct": 2.51,
+     "pct": 2.52,
      "signal": "list_now"
     },
     {
      "name": "Budapest 2025 Legends Sticker Capsule",
      "account": "LuxScythe",
-     "price": 0.1714,
-     "avg30": 0.1653,
-     "pct": 3.66,
+     "price": 0.1706,
+     "avg30": 0.1656,
+     "pct": 3.04,
      "signal": "list_now"
     },
     {
      "name": "Paris 2023 Challengers Sticker Capsule",
      "account": "LuxScythe",
-     "price": 0.0766,
-     "avg30": 0.0761,
-     "pct": 0.67,
+     "price": 0.077,
+     "avg30": 0.076,
+     "pct": 1.29,
      "signal": "list_now"
     },
     {
      "name": "Paris 2023 Contenders Sticker Capsule",
      "account": "LuxScythe",
-     "price": 0.0751,
+     "price": 0.076,
      "avg30": 0.0731,
-     "pct": 2.79,
+     "pct": 4.01,
      "signal": "list_now"
     },
     {
      "name": "2020 RMR Legends",
      "account": "LuxScythe",
      "price": 0.2014,
-     "avg30": 0.2002,
-     "pct": 0.6,
+     "avg30": 0.2009,
+     "pct": 0.27,
      "signal": "list_now"
     },
     {
      "name": "2020 RMR Challengers",
      "account": "LuxScythe",
-     "price": 0.195,
-     "avg30": 0.1915,
-     "pct": 1.84,
+     "price": 0.1977,
+     "avg30": 0.1912,
+     "pct": 3.4,
      "signal": "list_now"
     },
     {
      "name": "Falchion Case",
      "account": "Scythe_2",
-     "price": 1.5808,
-     "avg30": 1.5028,
-     "pct": 5.19,
+     "price": 1.7233,
+     "avg30": 1.5222,
+     "pct": 13.21,
      "signal": "list_now"
     }
    ],
@@ -383,23 +367,23 @@
     "diff": -18.46
    },
    {
+    "name": "ESL One Katowice 2015 Legends (Holo-Foil)",
+    "short": "ESL One Katowic…",
+    "account": "LuxScythe",
+    "px": 139.1603,
+    "avg": 149.1689,
+    "diff": -10.01
+   },
+   {
     "name": "ESL One Katowice 2015 Challengers (Holo-Foil)",
     "short": "ESL One Katowic…",
     "account": "LuxScythe",
     "px": 449.5171,
     "avg": 458.1263,
     "diff": -8.61
-   },
-   {
-    "name": "MP9 | Hot Rod (Factory New)",
-    "short": "MP9 Hot Rod",
-    "account": "LuxScythe",
-    "px": 249.7,
-    "avg": 241.5,
-    "diff": 8.2
    }
   ],
-  "moversSource": "sell_check_detail_2026-12-28.csv",
+  "moversSource": "sell_check_detail_2026-12-29.csv",
   "frameFund": {
    "wallet": 185.53,
    "goal": 1328.0,
@@ -507,13 +491,13 @@
  ],
  "siteCheck": {
   "csCombined": {
-   "site": 10882,
-   "widget": 11039,
+   "site": 11039,
+   "widget": 10857,
    "match": false
   },
   "csAccounts": {
    "LuxScythe": false,
-   "Scythe_2": true
+   "Scythe_2": false
   },
   "rlMain": {
    "match": false
