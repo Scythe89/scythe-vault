@@ -1,7 +1,7 @@
 {
  "_comment": "REAL data exported by /workspace/widget/scripts/export_widget.py; null = not available in the source files.",
  "schema": 3,
- "generatedAt": "2027-01-01T07:29:36-06:00",
+ "generatedAt": "2027-01-01T23:28:12-06:00",
  "dataDate": "2027-01-01",
  "links": {
   "site": "https://scythe89.github.io/scythe-vault/",
@@ -22,9 +22,9 @@
       "totalItems": 1598,
       "uniqueItems": 711,
       "marketableItems": 1570,
-      "value": 10039.42,
+      "value": 10234.39,
       "topItem": "ESL One Katowice 2015 Challengers (Holo-Foil)",
-      "topItemValue": 899.04
+      "topItemValue": 954.78
      },
      {
       "date": "2026-12-31",
@@ -427,18 +427,18 @@
  },
  "rl": {
   "account": "Scythe",
-  "snapshotDate": "2026-12-31",
-  "prevSessionDate": "2026-12-30",
+  "snapshotDate": "2027-01-01",
+  "prevSessionDate": "2026-12-31",
   "main": {
    "key": "2s",
    "playlist": "Ranked Doubles 2v2",
    "rank": "Champion II",
-   "division": "Division III",
-   "mmr": 1253,
-   "matches": 37,
-   "prevMmr": 1311,
-   "prevRank": "Champion III",
-   "prevDivision": "Division I"
+   "division": "Division IV",
+   "mmr": 1281,
+   "matches": 40,
+   "prevMmr": 1253,
+   "prevRank": "Champion II",
+   "prevDivision": "Division III"
   },
   "others": [
    {
@@ -446,9 +446,9 @@
     "playlist": "Ranked Standard 3v3",
     "rank": "Champion I",
     "division": "Division I",
-    "mmr": 1078,
-    "matches": 18,
-    "prevMmr": 1091,
+    "mmr": 1091,
+    "matches": 19,
+    "prevMmr": 1078,
     "prevRank": "Champion I",
     "prevDivision": "Division I"
    },
@@ -465,16 +465,16 @@
    }
   ],
   "hours": {
-   "main": 7275.0,
+   "main": 7276.0,
    "alt": 1245.9,
-   "prevMain": 7273.0,
+   "prevMain": 7275.0,
    "prevAlt": 1245.9,
    "mainName": "Scythe",
    "altName": "Scythe 2"
   },
   "lastSession": {
-   "date": "Dec 30",
-   "matches": 10
+   "date": "Jan 1",
+   "matches": 3
   }
  },
  "targets": [
@@ -523,12 +523,12 @@
  ],
  "siteCheck": {
   "csCombined": {
-   "site": 11097,
-   "widget": 10903,
-   "match": false
+   "site": 11098,
+   "widget": 11098,
+   "match": true
   },
   "csAccounts": {
-   "LuxScythe": false,
+   "LuxScythe": true,
    "Scythe_2": true
   },
   "rlMain": {
